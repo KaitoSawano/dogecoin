@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Copyright (c) 2016 The Bitcoin Core developers
-# Copyright (c) 2021 The Dogecoin Core developers
+# Copyright (c) 2026-present The Litonpay Core developers
 # Distributed under the MIT software license, see the accompanying
 # file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
@@ -220,7 +220,7 @@ if [[ $test == true ]]; then
     if [[ $commit == true ]]; then
         VERSION="f80bfe9068ac1a0619d48dad0d268894d926941e"
     else
-        VERSION="1.14.3"
+        VERSION="0.1.0"
     fi
     DESCRIPTORS=('test')
     SIGN_DESCRIPTORS=()

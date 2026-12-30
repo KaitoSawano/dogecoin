@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-# Copyright (c) 2021 The Dogecoin Core Developers
+# Copyright (c) 2026-present The Litonpay Core developers
 # Distributed under the MIT software license, see the accompanying
 # file COPYING or http://www.opensource.org/licenses/mit-license.php.
 """CreateAuxBlock QA test.

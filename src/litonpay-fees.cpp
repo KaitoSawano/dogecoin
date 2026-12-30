@@ -1,4 +1,4 @@
-// Copyright (c) 2021 The Dogecoin Core developers
+// Copyright (c) 2021 The Litonpay Core developers
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
@@ -7,11 +7,11 @@
 
 #include "policy/policy.h"
 #include "arith_uint256.h"
-#include "dogecoin.h"
+#include "litonpay.h"
 #include "txmempool.h"
 #include "util.h"
 #include "validation.h"
-#include "dogecoin-fees.h"
+#include "litonpay-fees.h"
 #include "amount.h"
 #ifdef ENABLE_WALLET
 #include "wallet/wallet.h"
@@ -19,17 +19,17 @@
 
 #ifdef ENABLE_WALLET
 
-CFeeRate GetDogecoinFeeRate(int priority)
+CFeeRate GetLitonpayFeeRate(int priority)
 {
     switch(priority)
     {
-    case SUCH_EXPENSIVE:
-        return CFeeRate(COIN / 100 * 521); // 5.21 DOGE, but very carefully avoiding floating point maths
-    case MANY_GENEROUS:
+    case FEE_HIGHEST:
+        return CFeeRate(COIN / 100 * 521); // 5.21 LTP, but very carefully avoiding floating point maths
+    case FEE_VERY_HIGH:
         return CFeeRate(CWallet::minTxFee.GetFeePerK() * 100);
-    case AMAZE:
+    case FEE_HIGH:
         return CFeeRate(CWallet::minTxFee.GetFeePerK() * 10);
-    case WOW:
+    case FEE_MEDIUM:
         return CFeeRate(CWallet::minTxFee.GetFeePerK() * 5);
     case MORE:
         return CFeeRate(CWallet::minTxFee.GetFeePerK() * 2);
@@ -40,18 +40,18 @@ CFeeRate GetDogecoinFeeRate(int priority)
     return CWallet::minTxFee;
 }
 
-const std::string GetDogecoinPriorityLabel(int priority)
+const std::string GetLitonpayPriorityLabel(int priority)
 {
     switch(priority)
     {
-    case SUCH_EXPENSIVE:
-        return _("Such expensive");
-    case MANY_GENEROUS:
-        return _("Many generous");
-    case AMAZE:
-        return _("Amaze");
-    case WOW:
-        return _("Wow");
+    case FEE_HIGHEST:
+        return _("Highest");
+    case FEE_VERY_HIGH:
+        return _("Very high");
+    case FEE_HIGH:
+        return _("High");
+    case FEE_MEDIUM:
+        return _("Medium");
     case MORE:
         return _("More");
     case MINIMUM:
@@ -64,7 +64,7 @@ const std::string GetDogecoinPriorityLabel(int priority)
 
 #endif
 
-CAmount GetDogecoinMinRelayFee(const CTransaction& tx, unsigned int nBytes, bool fAllowFree)
+CAmount GetLitonpayMinRelayFee(const CTransaction& tx, unsigned int nBytes, bool fAllowFree)
 {
     {
         LOCK(mempool.cs);
@@ -77,7 +77,7 @@ CAmount GetDogecoinMinRelayFee(const CTransaction& tx, unsigned int nBytes, bool
     }
 
     CAmount nMinFee = ::minRelayTxFeeRate.GetFee(nBytes);
-    nMinFee += GetDogecoinDustFee(tx.vout, nDustLimit);
+    nMinFee += GetLitonpayDustFee(tx.vout, nDustLimit);
 
     if (fAllowFree)
     {
@@ -94,7 +94,7 @@ CAmount GetDogecoinMinRelayFee(const CTransaction& tx, unsigned int nBytes, bool
     return nMinFee;
 }
 
-CAmount GetDogecoinDustFee(const std::vector<CTxOut> &vout, const CAmount dustLimit) {
+CAmount GetLitonpayDustFee(const std::vector<CTxOut> &vout, const CAmount dustLimit) {
     CAmount nFee = 0;
 
     // To limit dust spam, add the dust limit for each output

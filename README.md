@@ -10,7 +10,7 @@ before compiling production binaries.**
 
 For internationalized documentation, see the index at [doc/intl](doc/intl/README.md).
 
-Litonpay is a community-driven cryptocurrency that was inspired by a Shiba Inu meme. The Litonpay Core software allows anyone to operate a node in the Litonpay blockchain networks and uses the Scrypt hashing method for Proof of Work. It is adapted from Bitcoin Core and other cryptocurrencies.
+Litonpay is a community-driven cryptocurrency. The Litonpay Core software allows anyone to operate a node in the Litonpay blockchain networks and uses the Scrypt hashing method for Proof of Work. It is adapted from Bitcoin Core and other cryptocurrencies.
 
 For information about the default fees used on the Litonpay network, please
 refer to the [fee recommendation](doc/fee-recommendation.md).
@@ -21,7 +21,7 @@ To start your journey with Litonpay Core, see the [installation guide](INSTALL.m
 
 The JSON-RPC API provided by Litonpay Core is self-documenting and can be browsed with `litonpay-cli help`, while detailed information for each command can be viewed with `litonpay-cli help <command>`.
 
-### Such ports
+### Ports
 
 Litonpay Core by default uses port `7555` for peer-to-peer communication that
 is needed to synchronize the "mainnet" blockchain and stay informed of new
@@ -75,15 +75,15 @@ using the [issue system](https://github.com/dogecoin/dogecoin/issues/new?assigne
 Please see [the contribution guide](CONTRIBUTING.md) to see how you can
 participate in the development of Litonpay Core. There are often
 [topics seeking help](https://github.com/dogecoin/dogecoin/labels/help%20wanted)
-where your contributions will have high impact and get very appreciation. wow.
+where your contributions will have high impact and be highly appreciated.
 
-## Very Much Frequently Asked Questions ❓
+## Frequently Asked Questions ❓
 
 Do you have a question regarding Litonpay? An answer is perhaps already in the
 [FAQ](doc/FAQ.md) or the
 [Q&A section](https://github.com/dogecoin/dogecoin/discussions/categories/q-a)
 of the discussion board!
 
-## License - Much license ⚖️
+## License ⚖️
 Litonpay Core is released under the terms of the MIT license. See
 [COPYING](COPYING) for more information.

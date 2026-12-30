@@ -279,8 +279,8 @@
         <translation>Nœud</translation>
     </message>
     <message>
-        <source>&amp;Wow</source>
-        <translation>&amp;Wow</translation>
+        <source>&amp;Overview</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Show general overview of wallet</source>
@@ -750,8 +750,8 @@
         <translation>Cette étiquette devient rouge si un destinataire reçoit un montant inférieur au seuil actuel de poussière.</translation>
     </message>
     <message>
-        <source>Can vary +/- %1 koinu per input.</source>
-        <translation>Peut varier +/- %1 koinu(s) par entrée.</translation>
+        <source>Can vary +/- %1 aldian per input.</source>
+        <translation>Peut varier +/- %1 aldian(s) par entrée.</translation>
     </message>
     <message>
         <source>(no label)</source>
@@ -2533,7 +2533,7 @@ Utilisez cette fonctionnalité avec une extrême prudence.</translation>
         <translation>Cacher</translation>
     </message>
     <message>
-        <source>If the custom fee is set to 1000 koinu and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 koinu in fee, while &quot;total at least&quot; pays 1000 koinu. For transactions bigger than a kilobyte both pay by kilobyte.</source>
+        <source>If the custom fee is set to 1000 aldian and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 aldian in fee, while &quot;total at least&quot; pays 1000 aldian. For transactions bigger than a kilobyte both pay by kilobyte.</source>
         <translation>Si le tarif personnalisé est fixé à 1000 satoshis et que la transaction n&apos;est que de 250 octets, alors le tarif &quot;par kilooctet&quot; ne paie que 250 satoshis, tandis que le tarif &quot;total au moins&quot; paie 1000 satoshis. Pour les transactions supérieures à un kilooctet, les deux payent par kilooctet.</translation>
     </message>
     <message>
@@ -3890,8 +3890,8 @@ Utilisez cette fonctionnalité avec une extrême prudence.</translation>
         <translation>Toujours demander les adresses des pairs via une recherche DNS (par défaut : %u)</translation>
     </message>
     <message>
-        <source>Amaze</source>
-        <translation>Émerveiller</translation>
+        <source>High</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Append comment to the user agent string</source>
@@ -4154,8 +4154,8 @@ Utilisez cette fonctionnalité avec une extrême prudence.</translation>
         <translation>Faire en sorte que le portefeuille diffuse les transactions</translation>
     </message>
     <message>
-        <source>Many generous</source>
-        <translation>De nombreux généreux</translation>
+        <source>Very high</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Maximum per-connection receive buffer, &lt;n&gt;*1000 bytes (default: %u)</source>
@@ -4338,8 +4338,8 @@ Utilisez cette fonctionnalité avec une extrême prudence.</translation>
         <translation>Démarrage threads réseaux...</translation>
     </message>
     <message>
-        <source>Such expensive</source>
-        <translation>Plutôt coûteux</translation>
+        <source>Highest</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>The source code is available from %s.</source>
@@ -4490,8 +4490,8 @@ Utilisez cette fonctionnalité avec une extrême prudence.</translation>
         <translation>Indique s&apos;il faut fonctionner en mode blocs uniquement (par défaut : %u)</translation>
     </message>
     <message>
-        <source>Wow</source>
-        <translation>Wow</translation>
+        <source>Medium</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Zapping all transactions from wallet...</source>

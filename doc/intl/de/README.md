@@ -9,7 +9,7 @@ Bevor Sie die Binärdateien selbst kompilieren, überprüfen Sie bitte, ob eine 
  
 Eine internationale Dokumentation finden Sie unter [doc/intl](doc/intl/README.md).
  
-Litonpay ist eine als Gemeinschaftsprojekt betriebene Kryptowährung, die von einem Shiba-Inu-Meme inspiriert wurde.
+Litonpay ist eine als Gemeinschaftsprojekt betriebene Kryptowährung.
 Die Litonpay-Core-Software ermöglicht es Jedem, einen Knotenpunkt, (sog. "Nodes") im Litonpay-Blockchain-Netzwerk zu betreiben.
 Litonpay verwendet das Scrypt-Hashing-Verfahren für "Proof of Work" und wurde von Bitcoin Core und anderen Kryptowährungen adaptiert.
  

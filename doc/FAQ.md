@@ -1,6 +1,6 @@
-## Very Much Frequently Asked Questions ❓
+## Frequently Asked Questions ❓
 
-### How much doge can exist? – So many puppies! 🐕
+### How much LTP can exist?
 Early 2015 (approximately a year and a half after release) there were
 approximately 100,000,000,000 coins.
 Each subsequent block will grant 10,000 coins to encourage miners to continue to
@@ -8,7 +8,7 @@ secure the network and make up for lost wallets on hard drives/phones/lost
 encryption passwords/etc.
 
 
-### Such mining information ⛏
+### Mining information ⛏
 
 Litonpay uses a simplified variant of the scrypt key derivation function as its
 proof of work with a target time of one minute per block and difficulty

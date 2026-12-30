@@ -279,8 +279,8 @@
         <translation>Synchronisation avec le réseau...</translation>
     </message>
     <message>
-        <source>&amp;Wow</source>
-        <translation>&amp;Vue d&apos;ensemble</translation>
+        <source>&amp;Overview</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Node</source>
@@ -761,8 +761,8 @@
         <translation>Cette étiquette devient rouge si un destinataire reçoit un montant inférieur au seuil actuel de poussière.</translation>
     </message>
     <message>
-        <source>Can vary +/- %1 koinu(s) per input.</source>
-        <translation>Peut varier +/- %1 koinu(s) par entrée.</translation>
+        <source>Can vary +/- %1 aldian(s) per input.</source>
+        <translation>Peut varier +/- %1 aldian(s) par entrée.</translation>
     </message>
     <message>
         <source>(no label)</source>
@@ -777,8 +777,8 @@
         <translation>(monnaie)</translation>
     </message>
     <message>
-        <source>Can vary +/- %1 koinu per input.</source>
-        <translation>Peut varier de +/- %1 koinu par entrée.</translation>
+        <source>Can vary +/- %1 aldian per input.</source>
+        <translation>Peut varier de +/- %1 aldian par entrée.</translation>
     </message>
 </context>
 <context>
@@ -2780,8 +2780,8 @@ Utilisez cette fonctionnalité avec une extrême prudence.</translation>
         <translation>L&apos;utilisation de fallbackfee peut entraîner l&apos;envoi d&apos;une transaction dont la confirmation prendra plusieurs heures ou jours (voire jamais). Pensez à choisir vos frais manuellement ou attendez d&apos;avoir validé la chaîne complète.</translation>
     </message>
     <message>
-        <source>If the custom fee is set to 1000 koinu and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 koinu in fee, while &quot;total at least&quot; pays 1000 koinu. For transactions bigger than a kilobyte both pay by kilobyte.</source>
-        <translation>Si les frais personnalisés sont fixés à 1000 koinu et que la transaction ne représente que 250 octets, alors l&apos;option &quot;par kilo-octets&quot; ne paie que 250 koinu de frais, tandis que l&apos;option &quot;total au moins&quot; paie 1000 koinu. Pour les transactions supérieures à un kilo-octet, les deux options paient par kilo-octets.</translation>
+        <source>If the custom fee is set to 1000 aldian and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 aldian in fee, while &quot;total at least&quot; pays 1000 aldian. For transactions bigger than a kilobyte both pay by kilobyte.</source>
+        <translation>Si les frais personnalisés sont fixés à 1000 aldian et que la transaction ne représente que 250 octets, alors l&apos;option &quot;par kilo-octets&quot; ne paie que 250 aldian de frais, tandis que l&apos;option &quot;total au moins&quot; paie 1000 aldian. Pour les transactions supérieures à un kilo-octet, les deux options paient par kilo-octets.</translation>
     </message>
 </context>
 <context>
@@ -4536,16 +4536,16 @@ Utilisez cette fonctionnalité avec une extrême prudence.</translation>
         <translation>Ce produit comprend un logiciel développé par le projet OpenSSL pour une utilisation dans la boîte à outils OpenSSL %s et un logiciel cryptographique écrit par Eric Young ainsi qu&apos;un logiciel UPnP écrit par Thomas Bernard. L&apos;art du portefeuille papier a été fourni par Anacoluthia.</translation>
     </message>
     <message>
-        <source>Amaze</source>
-        <translation>Étonnant</translation>
+        <source>High</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Default</source>
         <translation>Défaut</translation>
     </message>
     <message>
-        <source>Many generous</source>
-        <translation>Très généreux</translation>
+        <source>Very high</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Minimum</source>
@@ -4560,12 +4560,12 @@ Utilisez cette fonctionnalité avec une extrême prudence.</translation>
         <translation>Recevoir et afficher les alertes du réseau P2P (par défaut: %u)</translation>
     </message>
     <message>
-        <source>Such expensive</source>
-        <translation>Très coûteux</translation>
+        <source>Highest</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Wow</source>
-        <translation>Wow</translation>
+        <source>Medium</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>-discardthreshold is set very high! This is the output amount that the wallet will discard (to fee) if it is smaller than this setting.</source>

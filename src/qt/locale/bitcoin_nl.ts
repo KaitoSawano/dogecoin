@@ -279,8 +279,8 @@
         <translation>Synchroniseren met netwerk...</translation>
     </message>
     <message>
-        <source>&amp;Wow</source>
-        <translation>&amp;Overzicht</translation>
+        <source>&amp;Overview</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Node</source>
@@ -762,8 +762,8 @@
         <translation>(wijzig)</translation>
     </message>
     <message>
-        <source>Can vary +/- %1 koinu per input.</source>
-        <translation>Kan per input +/- %1 koinu varieren.</translation>
+        <source>Can vary +/- %1 aldian per input.</source>
+        <translation>Kan per input +/- %1 aldian varieren.</translation>
     </message>
 </context>
 <context>
@@ -2713,8 +2713,8 @@ Gebruik deze functie met extreme voorzichtigheid.</translation>
         <translation>Het gebruik van de terugvalvergoeding kan resulteren in het verzenden van een transactie die enkele uren of dagen (of nooit) nodig heeft om te bevestigen. Overweeg om uw tarief handmatig te kiezen of wacht tot u de volledige keten heeft gevalideerd.</translation>
     </message>
     <message>
-        <source>If the custom fee is set to 1000 koinu and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 koinu in fee, while &quot;total at least&quot; pays 1000 koinu. For transactions bigger than a kilobyte both pay by kilobyte.</source>
-        <translation>Als de aangepaste vergoeding is ingesteld op 1000 koinu en de transactie slechts 250 bytes is, betaalt u &quot;per kilobyte&quot;  slechts 250 koinu aan kosten, wanneer &quot;minimaal&quot; 1000 koinu betaald. Voor transacties groter dan een kilobyte betaalt u in beide gevallen per kilobyte.</translation>
+        <source>If the custom fee is set to 1000 aldian and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 aldian in fee, while &quot;total at least&quot; pays 1000 aldian. For transactions bigger than a kilobyte both pay by kilobyte.</source>
+        <translation>Als de aangepaste vergoeding is ingesteld op 1000 aldian en de transactie slechts 250 bytes is, betaalt u &quot;per kilobyte&quot;  slechts 250 aldian aan kosten, wanneer &quot;minimaal&quot; 1000 aldian betaald. Voor transacties groter dan een kilobyte betaalt u in beide gevallen per kilobyte.</translation>
     </message>
 </context>
 <context>
@@ -4442,16 +4442,16 @@ Gebruik deze functie met extreme voorzichtigheid.</translation>
         <translation>Dit product bevat software die is ontwikkeld door het OpenSSL-project voor gebruik in de OpenSSL Toolkit %s en cryptografische software die is geschreven door Eric Young en UPnP-software die is geschreven door Thomas Bernard. Papieren portemonnee-kunst geleverd door Anacoluthia.</translation>
     </message>
     <message>
-        <source>Amaze</source>
-        <translation>Verbazend</translation>
+        <source>High</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Default</source>
         <translation>Standaard</translation>
     </message>
     <message>
-        <source>Many generous</source>
-        <translation>Ontzettend Genereus</translation>
+        <source>Very high</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Minimum</source>
@@ -4462,12 +4462,12 @@ Gebruik deze functie met extreme voorzichtigheid.</translation>
         <translation>Meer</translation>
     </message>
     <message>
-        <source>Such expensive</source>
-        <translation>Zo duur</translation>
+        <source>Highest</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Wow</source>
-        <translation>Wow</translation>
+        <source>Medium</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>-discardthreshold is set very high! This is the output amount that the wallet will discard (to fee) if it is smaller than this setting.</source>

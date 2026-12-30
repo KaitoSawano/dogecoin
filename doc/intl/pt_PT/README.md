@@ -4,7 +4,7 @@
 Litonpay Core [LTP]  
 </h1>
 
-Litonpay é uma criptomoeda voltada para a comunidade inspirada num meme Shiba Inu. O software Litonpay Core permite que qualquer pessoa opere um nó nas redes blockchain Litonpay e usa o método de hash Scrypt para Prova de Trabalho. É adaptado do Bitcoin Core e outras criptomoedas.
+Litonpay é uma criptomoeda voltada para a comunidade. O software Litonpay Core permite que qualquer pessoa opere um nó nas redes blockchain Litonpay e usa o método de hash Scrypt para Prova de Trabalho. É adaptado do Bitcoin Core e outras criptomoedas.
 
 Para mais informações acerca das taxas de transação utilizadas na rede Litonpay, por favor clica aqui:
 [taxas recomendadas](doc/fee-recommendation.md).
@@ -58,7 +58,7 @@ Se encontrastes um bug ou tivestes alguma situação incomum com este programa, 
 
 Por favor, acede ao [guia de contribuições](CONTRIBUTING.md) para ver como podes participar
 no desenvolvimento do Dogecoin Core. Existem alguns [pedidos de ajuda](https://github.com/dogecoin/dogecoin/labels/help%20wanted)
-onde os contribuintes terão uma grande importância e apreço. wow.
+onde os contribuintes terão uma grande importância e apreço.
 
 ## Perguntas frequentes ❓
 

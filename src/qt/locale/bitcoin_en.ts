@@ -356,8 +356,8 @@
     </message>
     <message>
         <location line="+164"/>
-        <source>&amp;Wow</source>
-        <translation type="unfinished">&amp;Wow</translation>
+        <source>&amp;Overview</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+1"/>
@@ -936,7 +936,7 @@
     </message>
     <message>
         <location line="+9"/>
-        <source>Can vary +/- %1 koinu per input.</source>
+        <source>Can vary +/- %1 aldian per input.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -3200,7 +3200,7 @@ Use this functionality with extreme caution.</source>
     </message>
     <message>
         <location line="+51"/>
-        <source>If the custom fee is set to 1000 koinu and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 koinu in fee, while &quot;total at least&quot; pays 1000 koinu. For transactions bigger than a kilobyte both pay by kilobyte.</source>
+        <source>If the custom fee is set to 1000 aldian and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 aldian in fee, while &quot;total at least&quot; pays 1000 aldian. For transactions bigger than a kilobyte both pay by kilobyte.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4936,7 +4936,7 @@ Use this functionality with extreme caution.</source>
     </message>
     <message>
         <location line="+1"/>
-        <source>Amaze</source>
+        <source>High</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -5266,7 +5266,7 @@ Use this functionality with extreme caution.</source>
     </message>
     <message>
         <location line="+1"/>
-        <source>Many generous</source>
+        <source>Very high</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -5496,7 +5496,7 @@ Use this functionality with extreme caution.</source>
     </message>
     <message>
         <location line="+1"/>
-        <source>Such expensive</source>
+        <source>Highest</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -5686,7 +5686,7 @@ Use this functionality with extreme caution.</source>
     </message>
     <message>
         <location line="+1"/>
-        <source>Wow</source>
+        <source>Medium</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

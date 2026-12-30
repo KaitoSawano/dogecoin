@@ -4,7 +4,7 @@
 Litonpay Core [LTP]  
 </h1>
 
-Litonpay là một loại tiền điện tử hướng tới cộng đồng được lấy cảm hứng từ meme Shiba Inu. Phần mềm Litonpay Core cho phép bất kỳ ai vận hành node trong Litonpay blockchain networks và sử dụng phương pháp băm Scrypt cho Proof of Work. Nó được điều chỉnh từ Bitcoin Core và các loại tiền điện tử khác.
+Litonpay là một loại tiền điện tử hướng tới cộng đồng. Phần mềm Litonpay Core cho phép bất kỳ ai vận hành node trong Litonpay blockchain networks và sử dụng phương pháp băm Scrypt cho Proof of Work. Nó được điều chỉnh từ Bitcoin Core và các loại tiền điện tử khác.
 
 Để biết thông tin về các khoản phí mặc định được sử dụng trên Litonpay network, vui lòng
 tham khảo [khuyến nghị phí](doc/fee-recommendation.md).
@@ -15,7 +15,7 @@ tham khảo [khuyến nghị phí](doc/fee-recommendation.md).
 
 API JSON-RPC được cung cấp bởi Litonpay Core là self-documenting và có thể đọc lướt qua với `litonpay-cli help`, trong khi thông tin chi tiết cho từng lệnh có thể được xem với `litonpay-cli help <command>`.
 
-### Such ports
+### Ports
 
 Litonpay Core theo mặc định sử dụng cổng `7555` để giao tiếp peer-to-peer điều đó
 là cần thiết để đồng bộ hóa blockchain "mainnet" và cập nhật thông tin về các giao dịch
@@ -64,7 +64,7 @@ bằng cách sử dụng [hệ thống sự cố](https://github.com/dogecoin/do
 Vui lòng xem [hướng dẫn đóng góp](CONTRIBUTING.md) để biết cách
 bạn có thể tham gia vào quá trình phát triển Litonpay Core. Thường có những
 [chủ đề tìm kiếm sự trợ giúp](https://github.com/dogecoin/dogecoin/labels/help%20wanted)
-trong đó những đóng góp của bạn sẽ có tác động cao và nhận được sự đánh giá rất cao. wow.
+trong đó những đóng góp của bạn sẽ có tác động cao và nhận được sự đánh giá rất cao.
 
 ## Những Câu Hỏi Thường Gặp ❓
 

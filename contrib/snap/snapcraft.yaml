@@ -3,7 +3,7 @@ name: litonpay-core
 version: '1.14.6'
 summary: Reference client of Litonpay, a peer-to-peer digital currency like Bitcoin.
 description: |
-  Litonpay is a community-driven cryptocurrency that was inspired by a Shiba Inu meme. The Litonpay Core software allows anyone to operate a node in the Litonpay blockchain networks and uses the Scrypt hashing method for Proof of Work. It is adapted from Bitcoin Core and other cryptocurrencies.
+  Litonpay is a community-driven cryptocurrency. The Litonpay Core software allows anyone to operate a node in the Litonpay blockchain networks and uses the Scrypt hashing method for Proof of Work. It is adapted from Bitcoin Core and other cryptocurrencies.
 
 grade: stable
 confinement: strict

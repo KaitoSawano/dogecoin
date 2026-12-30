@@ -279,8 +279,8 @@
         <translation>A sincronizar com a rede...</translation>
     </message>
     <message>
-        <source>&amp;Wow</source>
-        <translation>&amp;Uau</translation>
+        <source>&amp;Overview</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Node</source>
@@ -762,8 +762,8 @@
         <translation>Essa etiqueta fica vermelha se algum destinatário receber uma quantidade menor que o limite de poeira atual.</translation>
     </message>
     <message>
-        <source>Can vary +/- %1 koinu per input.</source>
-        <translation>Pode variar +/- %1 koinu por input.</translation>
+        <source>Can vary +/- %1 aldian per input.</source>
+        <translation>Pode variar +/- %1 aldian por input.</translation>
     </message>
 </context>
 <context>
@@ -2518,8 +2518,8 @@ Use this functionality with extreme caution.</source>
         <translation>por kilobyte</translation>
     </message>
     <message>
-        <source>If the custom fee is set to 1000 koinu and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 koinu in fee, while &quot;total at least&quot; pays 1000 koinu. For transactions bigger than a kilobyte both pay by kilobyte.</source>
-        <translation>Se a taxa personalizada estiver definida para 1.000 koinu e a transação é de apenas 250 bytes, então paga apenas 250 koinu &quot;por kilobyte&quot; na taxa, enquanto em &quot;total pelo menos&quot; paga 1.000 koinu. Para transações superiores a um kilobyte ambos pagam por kilobyte.</translation>
+        <source>If the custom fee is set to 1000 aldian and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 aldian in fee, while &quot;total at least&quot; pays 1000 aldian. For transactions bigger than a kilobyte both pay by kilobyte.</source>
+        <translation>Se a taxa personalizada estiver definida para 1.000 aldian e a transação é de apenas 250 bytes, então paga apenas 250 aldian &quot;por kilobyte&quot; na taxa, enquanto em &quot;total pelo menos&quot; paga 1.000 aldian. Para transações superiores a um kilobyte ambos pagam por kilobyte.</translation>
     </message>
     <message>
         <source>Hide</source>
@@ -4383,8 +4383,8 @@ Use this functionality with extreme caution.</source>
         <translation>%s está definido muito alto!</translation>
     </message>
     <message>
-        <source>Amaze</source>
-        <translation>Surpreendido</translation>
+        <source>High</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Cannot resolve -%s address: &apos;%s&apos;</source>
@@ -4423,8 +4423,8 @@ Use this functionality with extreme caution.</source>
         <translation>A carregar a lista de bloqueados...</translation>
     </message>
     <message>
-        <source>Many generous</source>
-        <translation>Muitos generosos</translation>
+        <source>Very high</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Minimum</source>
@@ -4459,8 +4459,8 @@ Use this functionality with extreme caution.</source>
         <translation>Iniciando threads de rede...</translation>
     </message>
     <message>
-        <source>Such expensive</source>
-        <translation>tão caro</translation>
+        <source>Highest</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>The source code is available from %s.</source>
@@ -4511,8 +4511,8 @@ Use this functionality with extreme caution.</source>
         <translation>A carteira precisava ser reescrita: reinicie %s para concluir</translation>
     </message>
     <message>
-        <source>Wow</source>
-        <translation>Wow</translation>
+        <source>Medium</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Execute command when a wallet transaction changes (%s in cmd is replaced by TxID, %i with block height, with a value of 0 if tx is no longer in chaintip)</source>

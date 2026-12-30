@@ -124,7 +124,7 @@ shibetoshi:~$ litonpay-cli sendtoaddress address amount
 shibetoshi:~$ litonpay-cli sendtoaddress nWSYUqtimF7B6qW4GBdczaG6jvqKutS1Nh 420
 ```
 
-So much spending power !
+The funds are now available to spend.
 
 Alternatively, four commands are needed to manually create a transaction: `listunspent`, `createrawtransaction`, `signrawtransaction` and `sendrawtransaction`.
 

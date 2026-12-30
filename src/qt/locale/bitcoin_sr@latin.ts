@@ -275,8 +275,8 @@
         <translation>Usklađivanje sa mrežom...</translation>
     </message>
     <message>
-        <source>&amp;Wow</source>
-        <translation>&amp;Pregled</translation>
+        <source>&amp;Overview</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Quit application</source>
@@ -752,7 +752,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Can vary +/- %1 koinu per input.</source>
+        <source>Can vary +/- %1 aldian per input.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2715,7 +2715,7 @@ Use this functionality with extreme caution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>If the custom fee is set to 1000 koinu and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 koinu in fee, while &quot;total at least&quot; pays 1000 koinu. For transactions bigger than a kilobyte both pay by kilobyte.</source>
+        <source>If the custom fee is set to 1000 aldian and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 aldian in fee, while &quot;total at least&quot; pays 1000 aldian. For transactions bigger than a kilobyte both pay by kilobyte.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -3927,7 +3927,7 @@ Use this functionality with extreme caution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Amaze</source>
+        <source>High</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4159,7 +4159,7 @@ Use this functionality with extreme caution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Many generous</source>
+        <source>Very high</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4339,7 +4339,7 @@ Use this functionality with extreme caution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Such expensive</source>
+        <source>Highest</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4487,7 +4487,7 @@ Use this functionality with extreme caution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Wow</source>
+        <source>Medium</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

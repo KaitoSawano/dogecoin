@@ -279,8 +279,8 @@
         <translation>Synchronizuji se se sítí...</translation>
     </message>
     <message>
-        <source>&amp;Wow</source>
-        <translation>&amp;Přehled</translation>
+        <source>&amp;Overview</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Node</source>
@@ -760,8 +760,8 @@
         <translation>Popisek zčervená, pokud má některý příjemce obdržet částku menší, než je aktuální práh pro prach.</translation>
     </message>
     <message>
-        <source>Can vary +/- %1 koinu(s) per input.</source>
-        <translation type="vanished">Může se lišit o +/– %1 koinu na každý vstup.</translation>
+        <source>Can vary +/- %1 aldian(s) per input.</source>
+        <translation type="vanished">Může se lišit o +/– %1 aldian na každý vstup.</translation>
     </message>
     <message>
         <source>(no label)</source>
@@ -776,7 +776,7 @@
         <translation>(drobné)</translation>
     </message>
     <message>
-        <source>Can vary +/- %1 koinu per input.</source>
+        <source>Can vary +/- %1 aldian per input.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -2539,8 +2539,8 @@ Use this functionality with extreme caution.</source>
         <translation>za kilobajt</translation>
     </message>
     <message>
-        <source>If the custom fee is set to 1000 koinu and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 koinu in fee, while &quot;total at least&quot; pays 1000 koinu. For transactions bigger than a kilobyte both pay by kilobyte.</source>
-        <translation>Pokud je vlastní poplatek nastavený na 1000 koinu a transakce má pouze 250 bajtů, tak „za kilobajt“ zaplatí poplatek jen 250 koinu, zatímco „přinejmenším“ zaplatí 1000 koinu. Pro transakce větší než kilobajt obě možnosti platí za kilobajt.</translation>
+        <source>If the custom fee is set to 1000 aldian and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 aldian in fee, while &quot;total at least&quot; pays 1000 aldian. For transactions bigger than a kilobyte both pay by kilobyte.</source>
+        <translation>Pokud je vlastní poplatek nastavený na 1000 aldian a transakce má pouze 250 bajtů, tak „za kilobajt“ zaplatí poplatek jen 250 aldian, zatímco „přinejmenším“ zaplatí 1000 aldian. Pro transakce větší než kilobajt obě možnosti platí za kilobajt.</translation>
     </message>
     <message>
         <source>Hide</source>
@@ -4551,7 +4551,7 @@ Use this functionality with extreme caution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Amaze</source>
+        <source>High</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4559,7 +4559,7 @@ Use this functionality with extreme caution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Many generous</source>
+        <source>Very high</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4575,7 +4575,7 @@ Use this functionality with extreme caution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Such expensive</source>
+        <source>Highest</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4583,7 +4583,7 @@ Use this functionality with extreme caution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Wow</source>
+        <source>Medium</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

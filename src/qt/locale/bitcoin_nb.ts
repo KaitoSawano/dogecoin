@@ -283,8 +283,8 @@
         <translation>Synkroniserer med nettverk...</translation>
     </message>
     <message>
-        <source>&amp;Wow</source>
-        <translation>&amp;Oversikt</translation>
+        <source>&amp;Overview</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Node</source>
@@ -766,7 +766,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Can vary +/- %1 koinu per input.</source>
+        <source>Can vary +/- %1 aldian per input.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -2525,8 +2525,8 @@ Use this functionality with extreme caution.</source>
         <translation>per kilobyte</translation>
     </message>
     <message>
-        <source>If the custom fee is set to 1000 koinu and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 koinu in fee, while &quot;total at least&quot; pays 1000 koinu. For transactions bigger than a kilobyte both pay by kilobyte.</source>
-        <translation>Hvis den egendefinerte avgiften er satt til 1000 koinu og transaksjonen bare er 250 bytes, da vil &quot;per kilobyte&quot; bare betale 250 koinu i gebyr, mens &quot;minstebeløp&quot; betaler 1000 koinu. For transaksjoner større enn en kilobyte vil begge betale for antall kilobyte.</translation>
+        <source>If the custom fee is set to 1000 aldian and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 aldian in fee, while &quot;total at least&quot; pays 1000 aldian. For transactions bigger than a kilobyte both pay by kilobyte.</source>
+        <translation>Hvis den egendefinerte avgiften er satt til 1000 aldian og transaksjonen bare er 250 bytes, da vil &quot;per kilobyte&quot; bare betale 250 aldian i gebyr, mens &quot;minstebeløp&quot; betaler 1000 aldian. For transaksjoner større enn en kilobyte vil begge betale for antall kilobyte.</translation>
     </message>
     <message>
         <source>Hide</source>
@@ -4358,7 +4358,7 @@ Use this functionality with extreme caution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Amaze</source>
+        <source>High</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4430,7 +4430,7 @@ Use this functionality with extreme caution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Many generous</source>
+        <source>Very high</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4466,7 +4466,7 @@ Use this functionality with extreme caution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Such expensive</source>
+        <source>Highest</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -4518,7 +4518,7 @@ Use this functionality with extreme caution.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Wow</source>
+        <source>Medium</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

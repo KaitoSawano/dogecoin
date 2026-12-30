@@ -6,7 +6,7 @@ Litonpay Core [LTP]
 
 **IMPORTANT : À partir d'août 2024, la branche `master` est devenue la branche principale d'intégration et est devenue instable. Veuillez consulter une version _taguée_ avant de compiler des binaires de production.**
 
-Litonpay est une crypto-monnaie communautaire qui s'inspire d'un mème de Shiba Inu. Le logiciel Litonpay Core permet à quiconque d'exploiter un nœud dans les réseaux de la blockchain Litonpay et utilise la méthode de hachage Scrypt pour la preuve de travail. Il est adapté de Bitcoin Core et d'autres crypto-monnaies.
+Litonpay est une crypto-monnaie communautaire. Le logiciel Litonpay Core permet à quiconque d'exploiter un nœud dans les réseaux de la blockchain Litonpay et utilise la méthode de hachage Scrypt pour la preuve de travail. Il est adapté de Bitcoin Core et d'autres crypto-monnaies.
 
 Pour plus d'informations sur les frais par défaut utilisés sur le réseau Litonpay, veuillez consulter la [recommandation sur les frais](doc/fee-recommendation.md).
 
@@ -60,7 +60,7 @@ Si vous trouvez un bug ou rencontrez des problèmes avec ce logiciel, veuillez l
 Veuillez consulter [le guide de contribution](CONTRIBUTING.md) pour voir comment vous pouvez
 participer au développement de Litonpay Core. Il y a souvent
 [des sujets demandant de l'aide](https://github.com/dogecoin/dogecoin/labels/help%20wanted)
-où vos contributions auront un impact considérable et seront très appréciées. wow.
+où vos contributions auront un impact considérable et seront très appréciées.
 
 ## Questions très fréquemment posées ❓
 
@@ -69,6 +69,6 @@ Vous avez une question concernant le Litonpay ? Une réponse se trouve peut-êtr
 [section Q&R](https://github.com/dogecoin/dogecoin/discussions/categories/q-a)
 du forum de discussion !
 
-## License - Much license ⚖️
+## License ⚖️
 Litonpay Core est publié sous les termes de la licence MIT. Voir
 [COPYING](COPYING) pour plus d'informations.

@@ -287,8 +287,8 @@
         <translation>Синхронизиране с мрежата...</translation>
     </message>
     <message>
-        <source>&amp;Wow</source>
-        <translation>&amp;Баланс!</translation>
+        <source>&amp;Overview</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Node</source>
@@ -798,7 +798,7 @@
         <translation>Този етикет става червен, ако някой от получателите получи сума в размер по-малкък от сегашния прахов праг.</translation>
     </message>
     <message>
-        <source>Can vary +/- %1 koinu per input.</source>
+        <source>Can vary +/- %1 aldian per input.</source>
         <translation>Може да варира +/- %1 коину на вход.</translation>
     </message>
 </context>
@@ -2753,7 +2753,7 @@ Use this functionality with extreme caution.</source>
         <translation>Адреса, който избрахте за ресто, не е част от този портфейл. Всички монети във вашия портфейл могат да бъдат изпратени до този адрес. Сигурни ли сте, че желаете това?</translation>
     </message>
     <message>
-        <source>If the custom fee is set to 1000 koinu and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 koinu in fee, while &quot;total at least&quot; pays 1000 koinu. For transactions bigger than a kilobyte both pay by kilobyte.</source>
+        <source>If the custom fee is set to 1000 aldian and the transaction is only 250 bytes, then &quot;per kilobyte&quot; only pays 250 aldian in fee, while &quot;total at least&quot; pays 1000 aldian. For transactions bigger than a kilobyte both pay by kilobyte.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -4062,8 +4062,8 @@ Use this functionality with extreme caution.</source>
         <translation>Адресни запитвания за партньори винаги ще бъдат осъществени чрез DNS проверка (по подразбиране: %u)</translation>
     </message>
     <message>
-        <source>Amaze</source>
-        <translation>Смайвам</translation>
+        <source>High</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Append comment to the user agent string</source>
@@ -4258,8 +4258,8 @@ Use this functionality with extreme caution.</source>
         <translation>Каране на портфейла да излъчва транзакции</translation>
     </message>
     <message>
-        <source>Many generous</source>
-        <translation>Толкова щедрост</translation>
+        <source>Very high</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Maximum per-connection receive buffer, &lt;n&gt;*1000 bytes (default: %u)</source>
@@ -4406,8 +4406,8 @@ Use this functionality with extreme caution.</source>
         <translation>Стартиране на мрежови нижки...</translation>
     </message>
     <message>
-        <source>Such expensive</source>
-        <translation>Баш скъпо</translation>
+        <source>Highest</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>The source code is available from %s.</source>
@@ -4526,8 +4526,8 @@ Use this functionality with extreme caution.</source>
         <translation>Дали да работи единствено в блоков режим (по подразбиране: %u)</translation>
     </message>
     <message>
-        <source>Wow</source>
-        <translation>Уау!</translation>
+        <source>Medium</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Zapping all transactions from wallet...</source>

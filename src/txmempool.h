@@ -34,15 +34,15 @@ class CBlockIndex;
 /** Minimum client version required to read fee_estimates.dat
  * Clients with a lower version than this should ignore the file
  */
-static const int FEEFILE_MIN_BACKCOMPAT_VERSION = 10000; // 0.1.0.0
+static const int FEEFILE_MIN_BACKCOMPAT_VERSION = 1000000; // 1.0.0.0
 
 /** Minimum client version required to read fee_estimates.dat
  * Files created with a lower version than this are ignored
  *
  * Due to bucket spacing and min/max changes in 1.14.7, set this
- * to 0.1.0.0 exactly.
+ * to 1.0.0.0 exactly.
  */
-static const int FEEFILE_MIN_COMPAT_VERSION_WRITER = 10000; // 0.1.0.0
+static const int FEEFILE_MIN_COMPAT_VERSION_WRITER = 1000000; // 1.0.0.0
 
 inline double AllowFreeThreshold()
 {

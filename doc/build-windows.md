@@ -79,7 +79,7 @@ git clone https://github.com/dogecoin/dogecoin.git
 git checkout <branchname>
 ```
 ... where `<branchname>` is the name of the branch you want to build, such as
-"0.1.0-dev" for the unstable branch or "master" for the most recent stable
+"1.0.0-dev" for the unstable branch or "master" for the most recent stable
 release.
 
 ## Building for 64-bit Windows

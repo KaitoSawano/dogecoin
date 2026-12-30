@@ -910,7 +910,7 @@ CTxMemPool::ReadFeeEstimates(CAutoFile& filein)
         if (nVersionRequired > CLIENT_VERSION)
             return error("CTxMemPool::ReadFeeEstimates(): up-version (%d) fee estimate file", nVersionRequired);
 
-        /* From 0.1.0, only accept fee estimate files created by a version equal to or higher than the
+        /* From 1.0.0, only accept fee estimate files created by a version equal to or higher than the
          * minimum writer version.
          *
          * If in the future any of the MIN_FEERATE, MAX_FEERATE or FEE_SPACING in policy/fees.h change,

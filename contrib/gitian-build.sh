@@ -220,7 +220,7 @@ if [[ $test == true ]]; then
     if [[ $commit == true ]]; then
         VERSION="f80bfe9068ac1a0619d48dad0d268894d926941e"
     else
-        VERSION="0.1.0"
+        VERSION="1.0.0"
     fi
     DESCRIPTORS=('test')
     SIGN_DESCRIPTORS=()

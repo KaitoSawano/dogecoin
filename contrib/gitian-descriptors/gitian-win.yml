@@ -1,5 +1,5 @@
 ---
-name: "litonpay-win-0.1"
+name: "litonpay-win-1.0"
 enable_cache: true
 suites:
 - "focal"

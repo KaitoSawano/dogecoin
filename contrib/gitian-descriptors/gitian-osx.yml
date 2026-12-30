@@ -1,5 +1,5 @@
 ---
-name: "litonpay-osx-0.1"
+name: "litonpay-osx-1.0"
 enable_cache: true
 suites:
 - "focal"

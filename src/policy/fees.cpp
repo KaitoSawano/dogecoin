@@ -482,7 +482,7 @@ void CBlockPolicyEstimator::Read(CAutoFile& filein, int nFileVersion)
     filein >> nFileBestSeenHeight;
     feeStats.Read(filein);
     nBestSeenHeight = nFileBestSeenHeight;
-    if (nFileVersion < 10000) {
+    if (nFileVersion < 139900) {
         TxConfirmStats priStats;
         priStats.Read(filein);
     }

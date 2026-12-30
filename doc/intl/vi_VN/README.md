@@ -1,7 +1,7 @@
 <h1 align="center">
 <img src="https://raw.githubusercontent.com/dogecoin/dogecoin/master/share/pixmaps/dogecoin256.svg" alt="Dogecoin" width="256"/>
 <br/><br/>
-Litonpay Core [DOGE, Ð]  
+Litonpay Core [LTP]  
 </h1>
 
 Litonpay là một loại tiền điện tử hướng tới cộng đồng được lấy cảm hứng từ meme Shiba Inu. Phần mềm Litonpay Core cho phép bất kỳ ai vận hành node trong Litonpay blockchain networks và sử dụng phương pháp băm Scrypt cho Proof of Work. Nó được điều chỉnh từ Bitcoin Core và các loại tiền điện tử khác.
@@ -17,15 +17,15 @@ API JSON-RPC được cung cấp bởi Litonpay Core là self-documenting và c�
 
 ### Such ports
 
-Litonpay Core theo mặc định sử dụng cổng `22556` để giao tiếp peer-to-peer điều đó
+Litonpay Core theo mặc định sử dụng cổng `7555` để giao tiếp peer-to-peer điều đó
 là cần thiết để đồng bộ hóa blockchain "mainnet" và cập nhật thông tin về các giao dịch
-và blocks mới. Ngoài ra, cổng JSONRPC có thể mở được, mặc định là cổng `22555` cho mainnet nodes.
+và blocks mới. Ngoài ra, cổng JSONRPC có thể mở được, mặc định là cổng `7554` cho mainnet nodes.
 Chúng tôi đặc biệt khuyến nghị không để lộ các cổng RPC với internet công cộng.
 
 | Function | mainnet | testnet | regtest |
 | :------- | ------: | ------: | ------: |
-| P2P      |   22556 |   44556 |   18444 |
-| RPC      |   22555 |   44555 |   18332 |
+| P2P      |   7555 |   8355 |   15444 |
+| RPC      |   7554 |   8354 |   15443 |
 
 ## Đang phát triển - Kế hoạch Moon 🌒
 
@@ -39,7 +39,7 @@ Các nguồn lực phát triển chính::
   theo dõi công việc đã lên kế hoạch và đang tiến hành cho các bản phát hành sắp tới.
 * [GitHub Discussion](https://github.com/dogecoin/dogecoin/discussions) được sử dụng để
   để thảo luận về các tính năng, được lên kế hoạch và chưa được kế hoạch, liên quan đến
-  sự phát triển của phần mềm Litonpay Core, các giao thức nền tảng và DOGE asset.
+  sự phát triển của phần mềm Litonpay Core, các giao thức nền tảng và LTP asset.
 
 ### Phiên bản Chiến lược
 Số phiên bản tuân theo ngữ nghĩa ```major.minor.patch```.

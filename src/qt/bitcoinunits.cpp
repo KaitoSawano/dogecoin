@@ -45,11 +45,11 @@ QString BitcoinUnits::name(int unit)
 {
     switch(unit)
     {
-    case MBTC: return QString("MDOGE");
-    case kBTC: return QString("kDOGE");
-    case BTC: return QString("DOGE");
-    case mBTC: return QString("mDOGE");
-    case uBTC: return QString::fromUtf8("μDOGE");
+    case MBTC: return QString("MLTP");
+    case kBTC: return QString("kLTP");
+    case BTC: return QString("LTP");
+    case mBTC: return QString("mLTP");
+    case uBTC: return QString::fromUtf8("μLTP");
     default: return QString("???");
     }
 }

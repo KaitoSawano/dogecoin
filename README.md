@@ -1,7 +1,7 @@
 <h1 align="center">
 <img src="https://raw.githubusercontent.com/dogecoin/dogecoin/master/share/pixmaps/dogecoin256.svg" alt="Dogecoin" width="256"/>
 <br/><br/>
-Litonpay Core [DOGE, Ð]  
+Litonpay Core [LTP]  
 </h1>
 
 **IMPORTANT: Starting August 2024, the `master` branch has become the primary
@@ -23,16 +23,16 @@ The JSON-RPC API provided by Litonpay Core is self-documenting and can be browse
 
 ### Such ports
 
-Litonpay Core by default uses port `22556` for peer-to-peer communication that
+Litonpay Core by default uses port `7555` for peer-to-peer communication that
 is needed to synchronize the "mainnet" blockchain and stay informed of new
 transactions and blocks. Additionally, a JSONRPC port can be opened, which
-defaults to port `22555` for mainnet nodes. It is strongly recommended to not
+defaults to port `7554` for mainnet nodes. It is strongly recommended to not
 expose RPC ports to the public internet.
 
 | Function | mainnet | testnet | regtest |
 | :------- | ------: | ------: | ------: |
-| P2P      |   22556 |   44556 |   18444 |
-| RPC      |   22555 |   44555 |   18332 |
+| P2P      |   7555 |   8355 |   15444 |
+| RPC      |   7554 |   8354 |   15443 |
 
 ## Ongoing development - Moon plan 🌒
 
@@ -46,7 +46,7 @@ Main development resources:
   follow planned and in-progress work for upcoming releases.
 * [GitHub Discussions](https://github.com/dogecoin/dogecoin/discussions) is used
   to discuss features, planned and unplanned, related to both the development of
-  the Litonpay Core software, the underlying protocols and the DOGE asset.
+  the Litonpay Core software, the underlying protocols and the LTP asset.
 
 ### Version strategy
 Version numbers are following ```major.minor.patch``` semantics.

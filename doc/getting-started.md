@@ -1,6 +1,6 @@
 ## Getting started
 
-This tutorial will help you to go through the basics to use Litonpay Core after you completed the [installation instructions](/INSTALL.md). You now have `litonpayd` or `litonpay-qt` executables available to run a node, and `litonpay-cli`/`litonpay-tx` tools to help you transact DOGE.
+This tutorial will help you to go through the basics to use Litonpay Core after you completed the [installation instructions](/INSTALL.md). You now have `litonpayd` or `litonpay-qt` executables available to run a node, and `litonpay-cli`/`litonpay-tx` tools to help you transact LTP.
 
 > **Note:** For simplicity, this guide assumes that executables can be found under the `PATH` environment variable.
 If needed, you can specify their location by typing `PATH=$PATH:/path/to/executables`, or prepend the full path to the command like:
@@ -47,7 +47,7 @@ Your node is now running and starts with a *synchronization process* that downlo
 
 Litonpay Core exposes a JSON-RPC interface that allows you to request information about the network, blockchain and individual transactions, send transactions to the networks and manage your wallet.
 
-The Litonpay Core installation provides the `litonpay-cli` tool to interact with the JSON-RPC from the command line, and the interface is exposed over HTTP on port `22555`, so that other tools and libraries can interact with it.
+The Litonpay Core installation provides the `litonpay-cli` tool to interact with the JSON-RPC from the command line, and the interface is exposed over HTTP on port `7554`, so that other tools and libraries can interact with it.
 
 To have an overview of the available commands, use the `help` command:
 
@@ -63,7 +63,7 @@ Some commands are different, but it's possible to use the [bitcoin RPC API docum
 
 ### Creating a wallet
 
-To receive DOGE, you need an address that is securely derived from a private key through a series of automatic, cryptographic operations. The *address* can be shared with anyone to receive DOGE, but the *private key* is sensitive information that allows anyone that knows it to spend the DOGE on the associated address.
+To receive LTP, you need an address that is securely derived from a private key through a series of automatic, cryptographic operations. The *address* can be shared with anyone to receive LTP, but the *private key* is sensitive information that allows anyone that knows it to spend the LTP on the associated address.
 
 By default, the Litonpay Core software will automatically create an address for you and securely store the private key in the wallet file.
 
@@ -90,7 +90,7 @@ shibetoshi:~$ litonpay-cli backupwallet /path/of/wallet/backup
 
 **Tip:** Litonpay addresses start with the letter `D`.
 
-You now have two wallet addresses to share with other people to receive DOGE! Consider avoiding [address reuse](https://en.bitcoin.it/wiki/Address_reuse) for anonymity and security reasons.
+You now have two wallet addresses to share with other people to receive LTP! Consider avoiding [address reuse](https://en.bitcoin.it/wiki/Address_reuse) for anonymity and security reasons.
 
 ### Verifying your balance
 
@@ -111,7 +111,7 @@ shibetoshi:~$ litonpay-cli getbalance "*" 5
 
 ### Sending transactions
 
-Dogecoin implements the [Unspent Transaction Output (UTXO)](https://en.wikipedia.org/wiki/Unspent_transaction_output) model to track which amounts of coin belong to an address. Owning DOGE means that you know the private key(s) to addresses that are associated with unspent outputs. To spend them, you have to compose a new transaction that spends the value from currently unspent outputs to new outputs.
+Dogecoin implements the [Unspent Transaction Output (UTXO)](https://en.wikipedia.org/wiki/Unspent_transaction_output) model to track which amounts of coin belong to an address. Owning LTP means that you know the private key(s) to addresses that are associated with unspent outputs. To spend them, you have to compose a new transaction that spends the value from currently unspent outputs to new outputs.
 
 ##### sendtoaddress
 
@@ -370,8 +370,8 @@ A node can expose 2 different ports: one port for the **Peer to Peer Network** (
 
 | Function | mainnet | testnet | regtest |
 | :------- | ------: | ------: | ------: |
-| P2P      |   22556 |   44556 |   18444 |
-| RPC      |   22555 |   44555 |   18332 |
+| P2P      |   7555 |   8355 |   15444 |
+| RPC      |   7554 |   8354 |   15443 |
 
 To configure them use the `-port` and `-rpcport` parameters.
 

@@ -1,7 +1,7 @@
 <h1 align="center">
 <img src="https://raw.githubusercontent.com/dogecoin/dogecoin/master/share/pixmaps/dogecoin256.svg" alt="Dogecoin" width="256"/>
 <br/><br/>
-Litonpay Core [DOGE, Ð]  
+Litonpay Core [LTP]  
 </h1>
 
 Litonpay é uma criptomoeda voltada para a comunidade inspirada num meme Shiba Inu. O software Litonpay Core permite que qualquer pessoa opere um nó nas redes blockchain Litonpay e usa o método de hash Scrypt para Prova de Trabalho. É adaptado do Bitcoin Core e outras criptomoedas.
@@ -17,16 +17,16 @@ A API JSON-RPC incluida no Litonpay Core é auto documentada e pode ser vista co
 
 ### Quais as portas
 
-O Litonpay Core utiliza por padrão a porta `22556` para comunicação em rede
+O Litonpay Core utiliza por padrão a porta `7555` para comunicação em rede
 ponto-a-ponto que é necessária para sincronizar a blockchain da "rede principal",
 (mainnet), e se manter atualizadas de novas transações e blocos. Adicionalmente a
-porta JSONRPC pode ser aberta que por defeito é `22555` para a rede principal.
+porta JSONRPC pode ser aberta que por defeito é `7554` para a rede principal.
 É fortemente recomendado a não expor as portas RPC publicamente na internet.
 
 |  Função  | mainnet | testnet | regtest |
 | :------- | ------: | ------: | ------: |
-| P2P      |   22556 |   44556 |   18444 |
-| RPC      |   22555 |   44555 |   18332 |
+| P2P      |   7555 |   8355 |   15444 |
+| RPC      |   7554 |   8354 |   15443 |
 
 ## Desenvolvimento continuo - Plano Lua 🌒
 
@@ -35,7 +35,7 @@ O Litonpay Core é um programa de código aberto gerido pela comunidade. O proce
 Recursos principais de Desenvolvimento:
 
 * [Projetos do Github](https://github.com/dogecoin/dogecoin/projects) é utilizado para conduzir trabalhos planeados ou que estejam em desenvolvimento para as próximas atualizações.
-* [Discussão do Github](https://github.com/dogecoin/dogecoin/discussions) é usado para discutir sobre as funcionalidades, planeadas ou não, relacionadas ao desenvolvimento do programa Dogecoin Core, os protocolos adjacentes e o criptoativo DOGE.
+* [Discussão do Github](https://github.com/dogecoin/dogecoin/discussions) é usado para discutir sobre as funcionalidades, planeadas ou não, relacionadas ao desenvolvimento do programa Dogecoin Core, os protocolos adjacentes e o criptoativo LTP.
 
 ### Estratégia das Versões
 Os numeros de compilação seguem a seguinte semantica:  ```major.minor.patch```

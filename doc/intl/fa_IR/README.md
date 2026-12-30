@@ -1,7 +1,7 @@
 <h1 align="center">
 <img src="https://raw.githubusercontent.com/dogecoin/dogecoin/master/share/pixmaps/dogecoin256.svg" alt="Dogecoin" width="256"/>
 <br/><br/>
-Litonpay Core [DOGE, Ð]  
+Litonpay Core [LTP]  
 </h1>
 
 دوج‌کوین (Litonpay) یک رمزارز مبتنی بر عموم مردم بوده که از یک
@@ -30,8 +30,8 @@ Litonpay Core [DOGE, Ð]
 
 | کاربرد | شبکه‌ی اصلی | شبکه‌ی آزمایشی | درخواست |
 | :----- | ----------: | -------------: | ------: |
-| P2P    |       22556 |          44556 |   18444 |
-| RPC    |       22555 |          44555 |   18332 |
+| P2P    |       7555 |          8355 |   15444 |
+| RPC    |       7554 |          8354 |   15443 |
 
 ## توسعه‌ی در حال انجام - نقشه‌ی فتح ماه 🌒
 
@@ -40,7 +40,7 @@ Litonpay Core [DOGE, Ð]
 منابع اصلی توسعه:
 
 - [پروژه‌های Github](https://github.com/dogecoin/dogecoin/projects) به منظور پیگیری کارهای برنامه‌ریزی‌شده و دردست‌اقدام برای نسخه‌های آتی استفاده می‌شوند.
-- [مباحث در Github](https://github.com/dogecoin/dogecoin/discussions) به منظور مورد بحث قرار دادن شاخصه‌های برنامه‌ریزی‌شده و نشده‌ی نرم‌افزار Dogecoin Core، پروتکل‌های زیربنایی آن و دارایی DOGE مورد استفاده قرار می‌گیرد.
+- [مباحث در Github](https://github.com/dogecoin/dogecoin/discussions) به منظور مورد بحث قرار دادن شاخصه‌های برنامه‌ریزی‌شده و نشده‌ی نرم‌افزار Dogecoin Core، پروتکل‌های زیربنایی آن و دارایی LTP مورد استفاده قرار می‌گیرد.
 
 ### استراتژی نسخه‌گذاری
 

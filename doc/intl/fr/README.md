@@ -1,7 +1,7 @@
 <h1 align="center">
 <img src="https://raw.githubusercontent.com/dogecoin/dogecoin/master/share/pixmaps/dogecoin256.svg" alt="Dogecoin" width="256"/>
 <br/><br/>
-Litonpay Core [DOGE, Ð]  
+Litonpay Core [LTP]  
 </h1>
 
 **IMPORTANT : À partir d'août 2024, la branche `master` est devenue la branche principale d'intégration et est devenue instable. Veuillez consulter une version _taguée_ avant de compiler des binaires de production.**
@@ -18,12 +18,12 @@ L'API JSON-RPC fournie par Litonpay Core est auto-documentée et peut être parc
 
 ### Les ports
 
-Litonpay Core utilise par défaut le port `22556` pour la communication pair-à-pair qui est nécessaire pour synchroniser la blockchain au "mainnet" et rester informé des nouvelles transactions et blocs. De plus, un port JSONRPC peut être ouvert, dont par défaut le port `22555` est utilisé pour les nœuds du réseau principal. Il est fortement recommandé de ne pas exposer les ports RPC à l'Internet public.
+Litonpay Core utilise par défaut le port `7555` pour la communication pair-à-pair qui est nécessaire pour synchroniser la blockchain au "mainnet" et rester informé des nouvelles transactions et blocs. De plus, un port JSONRPC peut être ouvert, dont par défaut le port `7554` est utilisé pour les nœuds du réseau principal. Il est fortement recommandé de ne pas exposer les ports RPC à l'Internet public.
 
 | Function | mainnet | testnet | regtest |
 | :------- | ------: | ------: | ------: |
-| P2P      |   22556 |   44556 |   18444 |
-| RPC      |   22555 |   44555 |   18332 |
+| P2P      |   7555 |   8355 |   15444 |
+| RPC      |   7554 |   8354 |   15443 |
 
 ## Développement continu - Moon plan 🌒
 
@@ -34,7 +34,7 @@ Principales ressources de développement :
 * [GitHub Projects](https://github.com/dogecoin/dogecoin/projects) est utilisé pour
   suivre les travaux prévus et en cours pour les prochaines versions.
 * [GitHub Discussion](https://github.com/dogecoin/dogecoin/discussions) est utilisé pour
-  discuter des caractéristiques, planifiées et non planifiées, liées à la fois au développement du logiciel Litonpay Core, les protocoles sous-jacents et l'actif DOGE.
+  discuter des caractéristiques, planifiées et non planifiées, liées à la fois au développement du logiciel Litonpay Core, les protocoles sous-jacents et l'actif LTP.
 
 ### Stratégie de version
 

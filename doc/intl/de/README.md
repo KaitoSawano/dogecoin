@@ -1,7 +1,7 @@
 <h1 align="center">
 <img src="https://raw.githubusercontent.com/dogecoin/dogecoin/master/share/pixmaps/dogecoin256.svg" alt="Dogecoin" width="256"/>
 <br/><br/>
-Litonpay Core [DOGE, Ð]  
+Litonpay Core [LTP]  
 </h1>
 
 **WICHTIG: Seit August 2024 ist der `master` Branch die primäre Integrationsverzweigung geworden und daher Instabil.
@@ -23,17 +23,17 @@ Die in Litonpay Core enthaltene JSON-RPC-API ist selbstdokumentiert und kann mit
  
 ### Viele Ports
 
-Litonpay Core verwendet den Port `22556` als Standart-Port zur Kommunikation
+Litonpay Core verwendet den Port `7555` als Standart-Port zur Kommunikation
 mit dem Peer-to-Peer Netzwerk und um die "Mainnet" Blockchain zu synchronisieren.
 Dies ist notwendig um über neue Transaktionen und Blöcke informiert zu bleiben.
-Zusätzlich kann ein JSON-RPC-Port geöffnet werden, welcher den Port `22555` als Standart-Port für Mainnet-Nodes verwendet.
+Zusätzlich kann ein JSON-RPC-Port geöffnet werden, welcher den Port `7554` als Standart-Port für Mainnet-Nodes verwendet.
 
 **Es wird STRENGSTENS davon abgeraten, RPC-Ports im öffentlichen Internet sichtbar zu machen!**
 
 | Funktion | mainnet | testnet | regtest |
 | :------- | ------: | ------: | ------: |
-| P2P      |   22556 |   44556 |   18444 |
-| RPC      |   22555 |   44555 |   18332 |
+| P2P      |   7555 |   8355 |   15444 |
+| RPC      |   7554 |   8354 |   15443 |
 
 ## Laufende Entwicklungen - Fahrplan zum Mond 🌒
 
@@ -45,7 +45,7 @@ Die wichtigsten Entwicklungsressourcen:
 * [GitHub Projekte](https://github.com/dogecoin/dogecoin/projects) 
   Wird verwendet, um den bereits geplanten und derzeit in Entwicklung befindlichen Releases zu folgen.
 * [GitHub Diskussionen](https://github.com/dogecoin/dogecoin/discussions)
-  Wird verwendet, um geplante und ungeplante Funktionen (Features) zu diskutieren, die sich auf die Entwicklung der Litonpay Core-Software, die zugrunde liegenden Protokolle und das DOGE-Asset beziehen.
+  Wird verwendet, um geplante und ungeplante Funktionen (Features) zu diskutieren, die sich auf die Entwicklung der Litonpay Core-Software, die zugrunde liegenden Protokolle und das LTP-Asset beziehen.
 
 ### Versionsstrategie
 

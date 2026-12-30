@@ -46,7 +46,7 @@ outputDir=$(pwd)/gitian-output
 read -r -d '' usage <<-EOF
 Usage: $scriptName [options] version
 
-Standalone script to perform the gitian build of Dogecoin Core. Perform
+Standalone script to perform the gitian build of Litonpay Core. Perform
 deterministic build for multiples Operating System, using Docker, LXC or
 KVM for virtualization. Sign binaries using PGP.
 
@@ -200,7 +200,7 @@ function download_file () {
 }
 
 function move_build_files() {
-    find build/out -type f -exec mv '{}' $outputDir/dogecoin-binaries/${VERSION}/ \;
+    find build/out -type f -exec mv '{}' $outputDir/litonpay-binaries/${VERSION}/ \;
 }
 
 function download_descriptor() {
@@ -310,21 +310,21 @@ popd
 
 if [[ $build == true ]]; then
     # Make output folder
-    mkdir -p $outputDir/dogecoin-binaries/"$VERSION"
+    mkdir -p $outputDir/litonpay-binaries/"$VERSION"
 
     pushd ./gitian-builder || exit 1
 
-    # Clean dogecoin git directory because of old caching
-    if [ -d inputs/dogecoin/ ]; then
-        echo "Cleaning Dogecoin directory..."
-        rm -rf inputs/dogecoin/
+    # Clean litonpay git directory because of old caching
+    if [ -d inputs/litonpay/ ]; then
+        echo "Cleaning Litonpay directory..."
+        rm -rf inputs/litonpay/
     fi
 
     for descriptor in "${DESCRIPTORS[@]}"; do
         echo ""
         echo "Compiling ${VERSION} ${descriptor}"
         echo ""
-        ./bin/gbuild -j "$proc" -m "$mem" --commit dogecoin="$COMMIT" --url dogecoin="$url" ../gitian-descriptors/gitian-"$descriptor".yml  || exit 1
+        ./bin/gbuild -j "$proc" -m "$mem" --commit litonpay="$COMMIT" --url litonpay="$url" ../gitian-descriptors/gitian-"$descriptor".yml  || exit 1
 
         if [ -n "$SIGNER" ]; then
             ./bin/gsign --signer "$SIGNER" --release "$VERSION"-"$descriptor" \

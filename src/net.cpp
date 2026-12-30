@@ -1552,7 +1552,7 @@ void ThreadMapPort()
             }
         }
 
-        std::string strDesc = "Dogecoin " + FormatFullVersion();
+        std::string strDesc = "Litonpay " + FormatFullVersion();
 
         try {
             while (true) {

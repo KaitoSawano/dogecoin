@@ -192,7 +192,7 @@ static const double DEFAULT_DECAY = 1.0 - (0.693 / 60.0); // 0.98845
  *
  * Rationale: More conservative than Bitcoin Core's 60% for "half" confidence,
  * but less conservative than the 85% for "normal" confidence, because the
- * Dogecoin miners have a hightened incentive to not orphan blocks while the
+ * Litonpay miners have a hightened incentive to not orphan blocks while the
  * impact of not being included in a block is only ~1/10th of Bitcoin's when
  * expressed in time expired.
  */

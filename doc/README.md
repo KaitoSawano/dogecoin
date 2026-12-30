@@ -1,9 +1,9 @@
-Dogecoin Core 0.14.2
+Litonpay Core 0.14.2
 =====================
 
 Development
 ---------------------
-The Dogecoin repo's [root README](/README.md) contains relevant information on the development process and automated testing.
+The Litonpay repo's [root README](/README.md) contains relevant information on the development process and automated testing.
 
 - [Developer Notes](developer-notes.md)
 - [Release Notes](release-notes.md)

@@ -1,7 +1,7 @@
 BIP List
 ---------
 
-This document lists the protocol features that are implemented by Dogecoin Core
+This document lists the protocol features that are implemented by Litonpay Core
 (up-to-date up to **v1.14.6**):
 
 ### From Bitcoin

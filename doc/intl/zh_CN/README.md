@@ -1,7 +1,7 @@
 <h1 align="center">
 <img src="https://raw.githubusercontent.com/dogecoin/dogecoin/master/share/pixmaps/dogecoin256.svg" alt="Dogecoin" width="256"/>
 <br/><br/>
-Dogecoin Core [DOGE, Ð]  
+Litonpay Core [DOGE, Ð]  
 </h1>
 
 狗狗币是一款受柴犬表情包启发，由社区驱动的加密货币。通过狗狗币内核软件，任何人都可以在狗狗币区块链网络中建立一个节点。节点采用Scrypt哈希算法来实现工作量证明(Proof of Work)。狗狗币内核是从比特币内核和其它加密货币演化而来。
@@ -12,7 +12,7 @@ Dogecoin Core [DOGE, Ð]
 
 开始使用狗狗币内核软件，请参考[安装指南](INSTALL.md)和[入门](doc/getting-started.md)教程。
 
-狗狗币内核提供基于自文档化的JSON-RPC API，可用`dogecoin-cli help`浏览。同时可用'dogecoin-cli help <command>`浏览每条命令的详细信息。
+狗狗币内核提供基于自文档化的JSON-RPC API，可用`litonpay-cli help`浏览。同时可用'litonpay-cli help <command>`浏览每条命令的详细信息。
 
 ### 炫酷的端口
 
